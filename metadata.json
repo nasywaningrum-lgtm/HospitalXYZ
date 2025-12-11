@@ -1,0 +1,5 @@
+{
+  "name": "MedCore AI Agent System",
+  "description": "A multi-agent hospital system orchestration interface powered by Gemini.",
+  "requestFramePermissions": []
+}
